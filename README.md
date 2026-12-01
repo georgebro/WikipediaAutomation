@@ -10,7 +10,6 @@ The framework follows the **Page Object Model (POM)** pattern and covers three m
 3. **Dark Mode Verification:** Automates switching the site to "Dark" mode and verifies the visual change.
 
 ## Architecture
-
 WikipediaAutomation/
 ├── Pages/
 │   ├── BasePage.cs                   # Navigation base class
@@ -34,7 +33,6 @@ WikipediaAutomation/
 - **API Integration:** Direct interaction with MediaWiki API for data verification.
 
 ---
-
 ## How to Run the Tests
 
 ### 1. Prerequisites
@@ -55,7 +53,6 @@ Test results and reports are generated at:
 `bin/Debug/net8.0/Reports/TestReport.html`
 
 ---
-
 ## Tech Stack
 - **C# / .NET 8**
 - **NUnit 3** – Test Engine
